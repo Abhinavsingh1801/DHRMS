@@ -1,0 +1,83 @@
+:root {
+  /* --- BASE DEFAULT (DARK) --- */
+  /* switched to Blue (215) from Purple (260) */
+  --color-primary: 215 90% 60%;
+  --color-primary-dark: 215 90% 50%;
+  --color-secondary: 170 80% 50%;
+  /* Teal accent */
+
+  --color-bg-dark: 220 15% 10%;
+  /* Deep dark blue-grey */
+  --color-bg-card: 220 15% 14%;
+  --color-bg-hover: 220 15% 18%;
+
+  --color-text-main: 220 10% 95%;
+  --color-text-muted: 220 10% 70%;
+  --color-text-inverse: 220 15% 10%;
+
+  --color-success: 150 80% 40%;
+  --color-error: 350 80% 50%;
+  --color-warning: 35 90% 60%;
+
+  /* Dynamic Utilities */
+  --color-border-subtle: rgba(255, 255, 255, 0.1);
+  --color-bg-overlay: rgba(255, 255, 255, 0.05);
+
+  /* Spacing */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+
+  /* Borders & Radius */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.3);
+  --shadow-glow: 0 0 15px rgba(50, 150, 255, 0.3);
+  /* Blue Glow */
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* --- LIGHT THEME --- */
+body.theme-light {
+  /* Darker Blue for Light Mode for contrast */
+  --color-primary: 215 85% 50%;
+  --color-primary-dark: 215 85% 40%;
+  --color-secondary: 170 80% 40%;
+
+  --color-bg-dark: 210 20% 98%;
+  --color-bg-card: 0 0% 100%;
+  --color-bg-hover: 210 20% 94%;
+
+  --color-text-main: 220 20% 15%;
+  --color-text-muted: 220 10% 45%;
+  --color-text-inverse: 0 0% 100%;
+
+  --color-border-subtle: rgba(0, 0, 0, 0.1);
+  --color-bg-overlay: rgba(0, 0, 0, 0.05);
+
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+  --shadow-glow: 0 0 15px rgba(50, 150, 255, 0.15);
+}
+
+/* --- ULTRA DARK (OLED) --- */
+body.theme-ultra-dark {
+  --color-bg-dark: 0 0% 0%;
+  --color-bg-card: 0 0% 5%;
+  --color-bg-hover: 0 0% 10%;
+
+  --color-text-main: 0 0% 90%;
+  --color-text-muted: 0 0% 60%;
+
+  --color-border-subtle: rgba(255, 255, 255, 0.15);
+  --shadow-glow: none;
+}
